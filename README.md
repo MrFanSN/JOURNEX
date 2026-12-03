@@ -1,6 +1,8 @@
 # JOURNEX
 
-Trading journal statis dalam satu file `index.html`, tanpa build step. Buka file tersebut di browser atau deploy folder ini ke Netlify/Vercel.
+Trading journal statis tanpa build step. Buka `index.html` di browser atau deploy folder ini ke Netlify/Vercel. `logo.svg` menyediakan versi mandiri 512 x 512 dari desain yang sama dengan logo dan favicon inline aplikasi.
+
+Fitur meliputi beberapa akun trading dengan modal awal yang bisa diedit, jurnal trade per akun, serta tema Navy, Emerald, Violet, Gold, dan Terang. Modal akun dapat diperbarui melalui menu Kelola akun; trade pada akun tersebut akan dihitung ulang.
 
 Tanpa konfigurasi Supabase, data disimpan di `localStorage` browser. Untuk login Google dan sinkronisasi cloud:
 
